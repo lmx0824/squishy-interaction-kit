@@ -1,5 +1,7 @@
 # 3D 捏压交互工具包
 
+[在线体验 squishy 可爱捏](https://squishy-kawaii-mobile.pages.dev/)
+
 从 squishy-kawaii 整理出的 3D 捏捏制作流程，涵盖 Blender 建模、材质、网页交互、薄膜、音效、橱窗和部署。随附的球体示例演示网页拾取、按压凹陷、整体压缩和松手回弹。
 
 ## 运行示例

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>3D 捏压交互示例</title>
+  <link rel="stylesheet" href="./demo.css">
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>3D 捏压交互</h1>
+      <button id="reset" type="button">复位</button>
+    </header>
+    <canvas tabindex="0" aria-label="捏压示例" aria-describedby="controls"></canvas>
+    <p id="status" role="status" hidden>无法启动 3D 渲染，请检查浏览器是否支持 WebGL 2。</p>
+    <p id="controls">按住球体或空格键捏压，松开后回弹。触屏和触控板也可以双指捏合。</p>
+  </main>
+</body>
+</html>

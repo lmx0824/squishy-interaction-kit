@@ -22,6 +22,7 @@ npm run preview
 | [skin.js](assets/demo/src/skin.js) | 局部凹陷、整体压缩、法线与光照 |
 | [pick.js](assets/demo/src/pick.js) | 拾取压缩网格并还原接触位置 |
 | [play.js](assets/demo/src/play.js) 和 [trackpad.js](assets/demo/src/trackpad.js) | 接入鼠标、触屏、触控板和键盘 |
-| [SKILL.md](SKILL.md) | 给 Codex 的实现与调试说明 |
+| [load-model.js](assets/demo/src/load-model.js) | 可选的 Gzip 模型加载函数 |
+| [SKILL.md](SKILL.md) | 给 Codex 的实现、调试和部署说明 |
 
-手感调试见[揉捏手感](references/squeeze-feel.md)，模型加载和静态发布见[部署说明](references/deployment.md)。Three.js 的许可证随源码保存在 [three.LICENSE.txt](assets/demo/src/vendor/three.LICENSE.txt)。
+Three.js 的许可证随源码保存在 [three.LICENSE.txt](assets/demo/src/vendor/three.LICENSE.txt)。
